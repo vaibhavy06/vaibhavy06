@@ -1,6 +1,10 @@
 name: Generate Contribution Snake
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
   schedule:
     # Runs every 24 hours. A non-zero minute avoids the busiest top-of-hour window.
     - cron: "17 3 * * *"
