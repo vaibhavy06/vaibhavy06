@@ -1,0 +1,43 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Runs every 24 hours. A non-zero minute avoids the busiest top-of-hour window.
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake-${{ github.repository }}
+  cancel-in-progress: true
+
+jobs:
+  generate-snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate contribution snake GIF and SVG
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: vaibhavy06
+          outputs: |
+            dist/github-contribution-grid-snake.gif?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-dark
+
+      - name: Verify generated assets
+        run: |
+          test -s dist/github-contribution-grid-snake.gif
+          test -s dist/github-contribution-grid-snake.svg
+          ls -lh dist
+
+      - name: Publish assets to the output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          force_orphan: true
+          enable_jekyll: false
