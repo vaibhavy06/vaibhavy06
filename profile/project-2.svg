@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="200" viewBox="0 0 380 200">
+<defs>
+<linearGradient id="projGrad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#21262d"/><stop offset="100%" stop-color="#161b22"/></linearGradient>
+</defs>
+<rect width="380" height="200" rx="12" fill="url(#projGrad)" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="0" width="4" height="200" rx="2" fill="#58a6ff"/>
+<text x="20" y="40" fill="#ffffff" font-size="16" font-weight="600" font-family="system-ui, sans-serif">ParkSense</text>
+<text x="20" y="70" fill="#8b949e" font-size="12" font-family="system-ui, sans-serif">Real-Time Smart Campus Parking Slot</text>
+<text x="20" y="88" fill="#8b949e" font-size="12" font-family="system-ui, sans-serif">Tracker with live map</text>
+<rect x="20" y="109" width="4" height="12" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="30" y="119" fill="#c9d1d9" font-size="11" font-family="system-ui, sans-serif">TypeScript</text>
+<rect x="110" y="109" width="4" height="12" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="120" y="119" fill="#c9d1d9" font-size="11" font-family="system-ui, sans-serif">Next.js</text>
+<rect x="20" y="131" width="4" height="12" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="30" y="141" fill="#c9d1d9" font-size="11" font-family="system-ui, sans-serif">Recharts</text>
+<text x="360" y="180" fill="#58a6ff" font-size="11" text-anchor="end" font-family="system-ui, sans-serif">View Project →</text>
+</svg>

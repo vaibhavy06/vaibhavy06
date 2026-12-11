@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+<defs>
+<linearGradient id="skillsGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#161b22"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+</defs>
+<rect width="800" height="380" rx="16" fill="url(#skillsGrad)" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="0" width="800" height="4" rx="2" fill="#58a6ff"/>
+<text x="40" y="50" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, sans-serif">Tech Stack</text>
+<rect x="40" y="90" width="170" height="30" rx="6" fill="#3fb950" opacity="0.2"/>
+<text x="50" y="110" fill="#3fb950" font-size="13" font-weight="600" font-family="system-ui, sans-serif">Programming</text>
+<rect x="40" y="135" width="4" height="14" rx="2" fill="#3fb950" opacity="0.6"/>
+<text x="52" y="146" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Python</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="40" y="157" width="4" height="14" rx="2" fill="#3fb950" opacity="0.6"/>
+<text x="52" y="168" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>C++</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="40" y="179" width="4" height="14" rx="2" fill="#3fb950" opacity="0.6"/>
+<text x="52" y="190" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>JavaScript</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="40" y="201" width="4" height="14" rx="2" fill="#3fb950" opacity="0.6"/>
+<text x="52" y="212" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>TypeScript</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.30000000000000004s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="230" y="90" width="170" height="30" rx="6" fill="#58a6ff" opacity="0.2"/>
+<text x="240" y="110" fill="#58a6ff" font-size="13" font-weight="600" font-family="system-ui, sans-serif">AI/ML</text>
+<rect x="230" y="135" width="4" height="14" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="242" y="146" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>PyTorch</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="230" y="157" width="4" height="14" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="242" y="168" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>NumPy</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.30000000000000004s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="230" y="179" width="4" height="14" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="242" y="190" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Pandas</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="230" y="201" width="4" height="14" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="242" y="212" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Scikit-learn</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="230" y="223" width="4" height="14" rx="2" fill="#58a6ff" opacity="0.6"/>
+<text x="242" y="234" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Hugging Face</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.6000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="420" y="90" width="170" height="30" rx="6" fill="#a371f7" opacity="0.2"/>
+<text x="430" y="110" fill="#a371f7" font-size="13" font-weight="600" font-family="system-ui, sans-serif">Development</text>
+<rect x="420" y="135" width="4" height="14" rx="2" fill="#a371f7" opacity="0.6"/>
+<text x="432" y="146" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>React</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="420" y="157" width="4" height="14" rx="2" fill="#a371f7" opacity="0.6"/>
+<text x="432" y="168" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Next.js</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="420" y="179" width="4" height="14" rx="2" fill="#a371f7" opacity="0.6"/>
+<text x="432" y="190" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>FastAPI</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.6000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="420" y="201" width="4" height="14" rx="2" fill="#a371f7" opacity="0.6"/>
+<text x="432" y="212" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Node.js</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.7000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="610" y="90" width="170" height="30" rx="6" fill="#d29922" opacity="0.2"/>
+<text x="620" y="110" fill="#d29922" font-size="13" font-weight="600" font-family="system-ui, sans-serif">Engineering</text>
+<rect x="610" y="135" width="4" height="14" rx="2" fill="#d29922" opacity="0.6"/>
+<text x="622" y="146" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Git</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.6000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="610" y="157" width="4" height="14" rx="2" fill="#d29922" opacity="0.6"/>
+<text x="622" y="168" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Docker</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.7000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="610" y="179" width="4" height="14" rx="2" fill="#d29922" opacity="0.6"/>
+<text x="622" y="190" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Linux</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="610" y="201" width="4" height="14" rx="2" fill="#d29922" opacity="0.6"/>
+<text x="622" y="212" fill="#c9d1d9" font-size="12" font-family="system-ui, sans-serif" opacity="0">
+<tspan>REST APIs</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.9000000000000001s" dur="0.3s" fill="freeze"/>
+</text>
+</svg>

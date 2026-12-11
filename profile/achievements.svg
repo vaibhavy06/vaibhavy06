@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<defs>
+<linearGradient id="achieveGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#161b22"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+</defs>
+<rect width="800" height="280" rx="16" fill="url(#achieveGrad)" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="0" width="800" height="4" rx="2" fill="#d29922"/>
+<text x="40" y="50" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, sans-serif">Achievements</text>
+<circle cx="55" cy="95" r="6" fill="#3fb950" opacity="0.3"/>
+<circle cx="55" cy="95" r="3" fill="#3fb950"/>
+<text x="75" y="100" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>600+ LeetCode problems solved</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="123" r="6" fill="#58a6ff" opacity="0.3"/>
+<circle cx="55" cy="123" r="3" fill="#58a6ff"/>
+<text x="75" y="128" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>200+ GeeksforGeeks problems</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="151" r="6" fill="#a371f7" opacity="0.3"/>
+<circle cx="55" cy="151" r="3" fill="#a371f7"/>
+<text x="75" y="156" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>100+ NeetCode problems</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="179" r="6" fill="#d29922" opacity="0.3"/>
+<circle cx="55" cy="179" r="3" fill="#d29922"/>
+<text x="75" y="184" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>IIT Kanpur hackathon workshop winner</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="207" r="6" fill="#ff6b6b" opacity="0.3"/>
+<circle cx="55" cy="207" r="3" fill="#ff6b6b"/>
+<text x="75" y="212" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Google Student Ambassador 2026</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="235" r="6" fill="#3fb950" opacity="0.3"/>
+<circle cx="55" cy="235" r="3" fill="#3fb950"/>
+<text x="75" y="240" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Smart India Hackathon: 2-time finalist</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.3s" fill="freeze"/>
+</text>
+<rect x="40" y="273" width="180" height="50" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+<text x="55" y="293" fill="#8b949e" font-size="11" font-family="system-ui, sans-serif">LeetCode</text>
+<text x="55" y="311" fill="#58a6ff" font-size="12" font-weight="600" font-family="ui-monospace, monospace">vaibhavyadav_2006</text>
+<rect x="240" y="273" width="180" height="50" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+<text x="255" y="293" fill="#8b949e" font-size="11" font-family="system-ui, sans-serif">GeeksforGeeks</text>
+<text x="255" y="311" fill="#58a6ff" font-size="12" font-weight="600" font-family="ui-monospace, monospace">vaibhavyadav_2006</text>
+</svg>
