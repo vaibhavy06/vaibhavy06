@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320">
+<defs>
+<linearGradient id="researchGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#161b22"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+<filter id="signalGlow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="800" height="320" rx="16" fill="url(#researchGrad)" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="0" width="800" height="4" rx="2" fill="#a371f7"/>
+<text x="40" y="50" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, sans-serif">Exploring the Frontier</text>
+<line x1="500" y1="130" x2="580" y2="140" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.0234096036922207s" repeatCount="indefinite"/></line>
+<line x1="500" y1="130" x2="580" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.7738959745388874s" repeatCount="indefinite"/></line>
+<line x1="500" y1="130" x2="580" y2="240" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.166403362188195s" repeatCount="indefinite"/></line>
+<line x1="500" y1="190" x2="580" y2="140" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="1.2868639980883307s" repeatCount="indefinite"/></line>
+<line x1="500" y1="190" x2="580" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.839468821472805s" repeatCount="indefinite"/></line>
+<line x1="500" y1="190" x2="580" y2="240" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="1.6054062201897574s" repeatCount="indefinite"/></line>
+<line x1="500" y1="250" x2="580" y2="140" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="1.8494269360874627s" repeatCount="indefinite"/></line>
+<line x1="500" y1="250" x2="580" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.044351183702994s" repeatCount="indefinite"/></line>
+<line x1="500" y1="250" x2="580" y2="240" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="1.036585715050055s" repeatCount="indefinite"/></line>
+<line x1="580" y1="140" x2="660" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.7462611868546367s" repeatCount="indefinite"/></line>
+<line x1="580" y1="190" x2="660" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="1.633090862735966s" repeatCount="indefinite"/></line>
+<line x1="580" y1="240" x2="660" y2="190" stroke="#58a6ff" stroke-width="1" opacity="0.3"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.1910955987862946s" repeatCount="indefinite"/></line>
+<circle cx="500" cy="160" r="3" fill="#3fb950" filter="url(#signalGlow)"><animate attributeName="cx" values="500;660" dur="2s" repeatCount="indefinite" begin="0.0s"/><animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite" begin="0.0s"/></circle>
+<circle cx="500" cy="205" r="3" fill="#3fb950" filter="url(#signalGlow)"><animate attributeName="cx" values="500;660" dur="2s" repeatCount="indefinite" begin="0.5s"/><animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite" begin="0.5s"/></circle>
+<circle cx="500" cy="250" r="3" fill="#3fb950" filter="url(#signalGlow)"><animate attributeName="cx" values="500;660" dur="2s" repeatCount="indefinite" begin="1.0s"/><animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite" begin="1.0s"/></circle>
+<circle cx="500" cy="130" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="2.413075729630215s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="190" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="1.6058814329373108s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="250" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="1.7564320693585724s" repeatCount="indefinite"/></circle>
+<circle cx="580" cy="140" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="1.9919356349410111s" repeatCount="indefinite"/></circle>
+<circle cx="580" cy="190" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="2.017892127220777s" repeatCount="indefinite"/></circle>
+<circle cx="580" cy="240" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="2.103443419659894s" repeatCount="indefinite"/></circle>
+<circle cx="660" cy="190" r="6" fill="#a371f7" opacity="0.8"><animate attributeName="r" values="5;7;5" dur="2.0484365416551187s" repeatCount="indefinite"/></circle>
+<circle cx="55" cy="105" r="3" fill="#a371f7"/>
+<text x="70" y="110" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Neuromorphic Computing</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="127" r="3" fill="#a371f7"/>
+<text x="70" y="132" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Brain-inspired AI</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="149" r="3" fill="#a371f7"/>
+<text x="70" y="154" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Multi-Agent Systems</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="223" r="3" fill="#a371f7"/>
+<text x="70" y="228" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>RAG Architectures</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="267" r="3" fill="#a371f7"/>
+<text x="70" y="272" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Robotics &amp; Autonomous Systems</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.3s" fill="freeze"/>
+</text>
+<circle cx="55" cy="311" r="3" fill="#a371f7"/>
+<text x="70" y="316" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Vision-Language-Action Models</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.3s" fill="freeze"/>
+</text>
+</svg>

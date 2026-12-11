@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<defs>
+<linearGradient id="aboutGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#161b22"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+</defs>
+<rect width="800" height="280" rx="16" fill="url(#aboutGrad)" stroke="#30363d" stroke-width="1"/>
+<rect x="0" y="0" width="800" height="4" rx="2" fill="#ff6b6b"/>
+<text x="40" y="50" fill="#ffffff" font-size="22" font-weight="600" font-family="system-ui, sans-serif">About Me</text>
+<text x="40" y="90" fill="#c9d1d9" font-size="14" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Second-year B.Tech Computer Science student exploring the intersection of AI, robotics, and software engineering. Passionate about building intelligent</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.4s" fill="freeze"/>
+</text>
+<text x="40" y="114" fill="#c9d1d9" font-size="14" font-family="system-ui, sans-serif" opacity="0">
+<tspan>systems and pushing the boundaries of what's possible with technology.</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.4s" fill="freeze"/>
+</text>
+<circle cx="50" cy="163" r="4" fill="#3fb950"/>
+<text x="65" y="168" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>Google Student Ambassador 2026</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.4s" fill="freeze"/>
+</text>
+<circle cx="50" cy="191" r="4" fill="#58a6ff"/>
+<text x="65" y="196" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>2-time Smart India Hackathon Finalist</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.4s" fill="freeze"/>
+</text>
+<circle cx="50" cy="219" r="4" fill="#d29922"/>
+<text x="65" y="224" fill="#c9d1d9" font-size="13" font-family="system-ui, sans-serif" opacity="0">
+<tspan>600+ LeetCode problems solved</tspan>
+<animate attributeName="opacity" from="0" to="1" begin="0.8999999999999999s" dur="0.4s" fill="freeze"/>
+</text>
+</svg>
