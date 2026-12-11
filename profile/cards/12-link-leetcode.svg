@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="40" viewBox="0 0 110 40" fill="none"><style>
+.b{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.fade{animation:fade 1s ease both}@keyframes fade{from{opacity:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.34,1.56,.64,1) both}@keyframes pop{from{opacity:0;transform:scale(.3)}}
+.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.breathe{animation:breathe 2.4s ease-in-out infinite}@keyframes breathe{50%{opacity:.35}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.3s cubic-bezier(.16,1,.3,1) both}@keyframes grow{from{transform:scaleX(0)}}
+.shine{animation:shine 6s ease-in-out infinite}@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(220%)}}
+.type{animation:type 2s steps(20) infinite}@keyframes type{0%,100%{width:0}50%{width:10px}}
+.slide{animation:slide .8s ease both}@keyframes slide{from{opacity:0;transform:translateX(-20px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="109" height="39" rx="8" fill="#17191C" stroke="#FFA116" stroke-width="1"/><g transform="translate(8 8) scale(1.0000)"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-5.4-5.4A1.375 1.375 0 0 0 0 1.375v5.649a1.375 1.375 0 0 0 .438 1.06l5.275 5.275-5.275 5.275A1.375 1.375 0 0 0 0 18.603v5.649a1.375 1.375 0 0 0 2.331.96l5.4-5.4 5.406 5.4a1.375 1.375 0 0 0 2.331-.96v-5.649a1.375 1.375 0 0 0-.438-1.06l-5.275-5.275 5.275-5.275A1.375 1.375 0 0 0 15.474 7.024V1.375a1.375 1.375 0 0 0-1.991-1.375z" fill="#FFA116"/></g><text x="40" y="25" class="b fade" font-size="11" font-weight="600" fill="#F3EEE6">LeetCode</text></svg>

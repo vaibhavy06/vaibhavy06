@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none"><style>
+.b{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.fade{animation:fade 1s ease both}@keyframes fade{from{opacity:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.34,1.56,.64,1) both}@keyframes pop{from{opacity:0;transform:scale(.3)}}
+.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.breathe{animation:breathe 2.4s ease-in-out infinite}@keyframes breathe{50%{opacity:.35}}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.3s cubic-bezier(.16,1,.3,1) both}@keyframes grow{from{transform:scaleX(0)}}
+.shine{animation:shine 6s ease-in-out infinite}@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(220%)}}
+.type{animation:type 2s steps(20) infinite}@keyframes type{0%,100%{width:0}50%{width:10px}}
+.slide{animation:slide .8s ease both}@keyframes slide{from{opacity:0;transform:translateX(-20px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="topglow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x=".5" y=".5" width="899" height="239" rx="18" fill="#0F1012" stroke="#26292E"/><rect x="1" y="1" width="898" height="80" rx="18" fill="url(#topglow)" opacity=".5"/><text x="32" y="48" class="b fade" font-weight="700" font-size="21" fill="#F3EEE6">Vaibhav Yadav</text><text x="868" y="47" text-anchor="end" class="m fade" font-size="11.5" letter-spacing="1" fill="#5E5A55">AI/ML Engineer | Software Developer | Research Enthusiast</text>
+<circle cx="820" cy="48" r="20" fill="#FF6B6B" class="breathe"/>
+<g transform="translate(808 36) scale(1.0000)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" fill="#FFFFFF"/></g>
+<text x="32" y="90" class="b fade" font-size="42" font-weight="800" fill="#F3EEE6">Vaibhav Yadav</text>
+<text x="32" y="125" class="m fade" font-size="14" fill="#FF6B6B" style="animation-delay:.1s">vaibhavy06</text>
+<text x="32" y="155" class="b fade" font-size="16" fill="#A29C94" style="animation-delay:.2s">Building intelligent systems at the intersection of</text>
+<text x="32" y="180" class="b fade" font-size="16" fill="#A29C94" style="animation-delay:.3s">AI, research, robotics, and software engineering.</text>
+</svg>
