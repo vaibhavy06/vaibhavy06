@@ -20,12 +20,12 @@ OUT = ROOT / "cards"
 OUT.mkdir(exist_ok=True)
 ICONS = json.loads((ROOT / "icons.json").read_text())
 
-# ─────────── palette: dark charcoal + crimson/white accents ───────────
-BG, BG2, LINE = "#0F1012", "#17191C", "#26292E"
-TEXT, MUTE, DIM, INK = "#F3EEE6", "#A29C94", "#5E5A55", "#16130F"
-CRIMSON, WHITE, SAGE, CYAN = "#FF6B6B", "#FFFFFF", "#3FB950", "#58A6FF"
+# ─────────── palette: futuristic dark with red/white/electric-blue accents ───────────
+BG, BG2, LINE = "#08090D", "#0D0F12", "#1A1D23"
+TEXT, MUTE, DIM, INK = "#FFFFFF", "#8B949E", "#484F58", "#0A0C10"
+CRIMSON, WHITE, BLUE, CYAN, GREEN = "#E63946", "#FFFFFF", "#4B8EFF", "#58A6FF", "#3FB950"
 PURPLE, ORANGE, PINK = "#A371F7", "#D29922", "#FF9EB1"
-HEAT = ["#1C1E22", "#2E4429", "#4C7A38", "#3FB950", "#58A6FF", "#FF6B6B"]
+HEAT = ["#0D1117", "#1E2329", "#2E4429", "#3FB950", "#4B8EFF", "#E63946"]
 
 STATIC = os.environ.get("STATIC") == "1"
 
@@ -190,7 +190,7 @@ def card_02_about():
 <text x="60" y="230" class="b fade" font-size="13" fill="{MUTE}" style="animation-delay:.5s">Neuromorphic Computing Research</text>
 {icon("robot", 280, 215, 20, CYAN)}
 <text x="308" y="230" class="b fade" font-size="13" fill="{MUTE}" style="animation-delay:.55s">Autonomous Robotics</text>
-{icon("shield", 520, 215, 20, SAGE)}
+{icon("shield", 520, 215, 20, BLUE)}
 <text x="548" y="230" class="b fade" font-size="13" fill="{MUTE}" style="animation-delay:.6s">Cybersecurity</text>
 """
     doc("02-about.svg", w, h, body)
@@ -281,7 +281,7 @@ def card_05_streak():
     body += f'<text x="280" y="95" class="b fade" font-size="32" font-weight="700" fill="{CRIMSON}" style="animation-delay:.2s">{STATS["total"]}</text>'
 
     body += f'<text x="400" y="95" class="b fade" font-size="14" fill="{TEXT}" style="animation-delay:.3s">Current Streak</text>'
-    body += f'<text x="580" y="95" class="b fade" font-size="32" font-weight="700" fill="{SAGE}" style="animation-delay:.4s">🔥</text>'
+    body += f'<text x="580" y="95" class="b fade" font-size="32" font-weight="700" fill="{GREEN}" style="animation-delay:.4s">🔥</text>'
 
     body += f'<text x="32" y="130" class="m fade" font-size="11" fill="{MUTE}" style="animation-delay:.5s">Best Day: {max(d[1] for d in STATS["days"][-365:])} contributions</text>'
 
@@ -361,7 +361,7 @@ def card_08_trophies():
         ("Google Student Ambassador 2026", CRIMSON),
         ("Smart India Hackathon Finalist (2x)", ORANGE),
         ("IIT Kanpur Hackathon Workshop Winner", PURPLE),
-        ("600+ LeetCode Problems", SAGE),
+        ("600+ LeetCode Problems", GREEN),
         ("200+ GeeksforGeeks Problems", CYAN),
         ("100+ NeetCode Problems", PINK),
     ]
@@ -385,7 +385,7 @@ def card_09_achievements():
         ("YOLO", CRIMSON),
         ("Quickdraw", ORANGE),
         ("Arctic Code Vault", CYAN),
-        ("Pull Shark", SAGE),
+        ("Pull Shark", GREEN),
     ]
 
     x = 32
@@ -404,7 +404,7 @@ def card_10_coding():
 
     platforms = [
         ("LeetCode", "vaibhavyadav_2006", "https://leetcode.com/u/vaibhavyadav_2006/", CRIMSON),
-        ("GeeksforGeeks", "vaibhavyadav_2006", "https://www.geeksforgeeks.org/user/vaibhavyadav_2006/", SAGE),
+        ("GeeksforGeeks", "vaibhavyadav_2006", "https://www.geeksforgeeks.org/user/vaibhavyadav_2006/", GREEN),
     ]
 
     x = 32
@@ -498,7 +498,7 @@ def main():
         ("SentinelX", "Cybersecurity Monitoring & Real-Time Threat Detection Platform", "TypeScript · FastAPI · Docker", CRIMSON, "https://github.com/vaibhavy06/sentinelx-"),
         ("ParkSense", "Real-Time Smart Campus Parking Slot Tracker with live map", "TypeScript · Next.js · Recharts", CYAN, "https://github.com/vaibhavy06/ParkSense-Real-Time-Smart-Campus-Parking-slot-Tracker"),
         ("PRALAY", "Disaster decision-support platform for Himalayan river basins", "Python · FastAPI · React", PURPLE, "https://github.com/vaibhavy06/Pralay-sih-project"),
-        ("Scalable API", "Production-ready microservices backend with FastAPI", "Python · FastAPI · Kubernetes", SAGE, "https://github.com/vaibhavy06/scalable-api-system"),
+        ("Scalable API", "Production-ready microservices backend with FastAPI", "Python · FastAPI · Kubernetes", GREEN, "https://github.com/vaibhavy06/scalable-api-system"),
     ]
 
     for name, desc, tech, color, url in projects:
