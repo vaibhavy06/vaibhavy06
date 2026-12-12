@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="node-grad-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E63946"/>
+      <stop offset="100%" style="stop-color:#FF6B6B"/>
+    </linearGradient>
+    <linearGradient id="node-grad-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4B8EFF"/>
+      <stop offset="100%" style="stop-color:#58A6FF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <style>
+    @keyframes flow {
+      0% { stroke-dashoffset: 20; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse-node {
+      0%, 100% { r: 6; opacity: 0.7; }
+      50% { r: 8; opacity: 1; }
+    }
+    @keyframes signal {
+      0% { opacity: 0; }
+      50% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    .flow { stroke-dasharray: 10 5; animation: flow 1s linear infinite; }
+    .pulse-node { animation: pulse-node 2s ease-in-out infinite; }
+    .signal { animation: signal 1.5s ease-in-out infinite; }
+  </style>
+  
+  <!-- Background -->
+  <rect width="900" height="200" fill="#08090D"/>
+  
+  <!-- Layer 1 - Input nodes -->
+  <g>
+    <circle cx="100" cy="50" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0s"/>
+    <circle cx="100" cy="100" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0.2s"/>
+    <circle cx="100" cy="150" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0.4s"/>
+  </g>
+  
+  <!-- Layer 2 - Hidden nodes -->
+  <g>
+    <circle cx="300" cy="40" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.1s"/>
+    <circle cx="300" cy="80" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.3s"/>
+    <circle cx="300" cy="120" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.5s"/>
+    <circle cx="300" cy="160" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.7s"/>
+  </g>
+  
+  <!-- Layer 3 - Hidden nodes -->
+  <g>
+    <circle cx="500" cy="60" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0.15s"/>
+    <circle cx="500" cy="100" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0.35s"/>
+    <circle cx="500" cy="140" r="6" fill="url(#node-grad-cyan)" class="pulse-node" style="animation-delay: 0.55s"/>
+  </g>
+  
+  <!-- Layer 4 - Output nodes -->
+  <g>
+    <circle cx="700" cy="80" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.2s"/>
+    <circle cx="700" cy="120" r="6" fill="url(#node-grad-red)" class="pulse-node" style="animation-delay: 0.4s"/>
+  </g>
+  
+  <!-- Connections - Layer 1 to 2 -->
+  <g stroke="#1A1D23" stroke-width="1" opacity="0.6">
+    <line x1="100" y1="50" x2="300" y2="40" class="flow"/>
+    <line x1="100" y1="50" x2="300" y2="80" class="flow" style="animation-delay: 0.1s"/>
+    <line x1="100" y1="100" x2="300" y2="80" class="flow" style="animation-delay: 0.2s"/>
+    <line x1="100" y1="100" x2="300" y2="120" class="flow" style="animation-delay: 0.3s"/>
+    <line x1="100" y1="150" x2="300" y2="120" class="flow" style="animation-delay: 0.4s"/>
+    <line x1="100" y1="150" x2="300" y2="160" class="flow" style="animation-delay: 0.5s"/>
+  </g>
+  
+  <!-- Connections - Layer 2 to 3 -->
+  <g stroke="#1A1D23" stroke-width="1" opacity="0.6">
+    <line x1="300" y1="40" x2="500" y2="60" class="flow" style="animation-delay: 0.15s"/>
+    <line x1="300" y1="80" x2="500" y2="60" class="flow" style="animation-delay: 0.25s"/>
+    <line x1="300" y1="80" x2="500" y2="100" class="flow" style="animation-delay: 0.35s"/>
+    <line x1="300" y1="120" x2="500" y2="100" class="flow" style="animation-delay: 0.45s"/>
+    <line x1="300" y1="120" x2="500" y2="140" class="flow" style="animation-delay: 0.55s"/>
+    <line x1="300" y1="160" x2="500" y2="140" class="flow" style="animation-delay: 0.65s"/>
+  </g>
+  
+  <!-- Connections - Layer 3 to 4 -->
+  <g stroke="#1A1D23" stroke-width="1" opacity="0.6">
+    <line x1="500" y1="60" x2="700" y2="80" class="flow" style="animation-delay: 0.2s"/>
+    <line x1="500" y1="100" x2="700" y2="80" class="flow" style="animation-delay: 0.3s"/>
+    <line x1="500" y1="100" x2="700" y2="120" class="flow" style="animation-delay: 0.4s"/>
+    <line x1="500" y1="140" x2="700" y2="120" class="flow" style="animation-delay: 0.5s"/>
+  </g>
+  
+  <!-- Signal particles -->
+  <g>
+    <circle cx="200" cy="65" r="3" fill="#4B8EFF" class="signal" style="animation-delay: 0s"/>
+    <circle cx="200" cy="135" r="3" fill="#4B8EFF" class="signal" style="animation-delay: 0.3s"/>
+    <circle cx="400" cy="70" r="3" fill="#E63946" class="signal" style="animation-delay: 0.15s"/>
+    <circle cx="400" cy="130" r="3" fill="#E63946" class="signal" style="animation-delay: 0.45s"/>
+    <circle cx="600" cy="90" r="3" fill="#4B8EFF" class="signal" style="animation-delay: 0.25s"/>
+    <circle cx="600" cy="110" r="3" fill="#4B8EFF" class="signal" style="animation-delay: 0.35s"/>
+  </g>
+  
+  <!-- Labels -->
+  <text x="100" y="185" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">INPUT</text>
+  <text x="300" y="185" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">HIDDEN 1</text>
+  <text x="500" y="185" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">HIDDEN 2</text>
+  <text x="700" y="185" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">OUTPUT</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#08090D"/>
+      <stop offset="50%" style="stop-color:#0D0F12"/>
+      <stop offset="100%" style="stop-color:#08090D"/>
+    </linearGradient>
+    <linearGradient id="glow-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E63946;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#E63946;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#E63946;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="glow-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4B8EFF;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#4B8EFF;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#4B8EFF;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(200%); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -100; }
+    }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    .scan { animation: scan 4s linear infinite; }
+    .float { animation: float 4s ease-in-out infinite; }
+    .rotate { animation: rotate 20s linear infinite; transform-origin: center; }
+    .dash { stroke-dasharray: 10 5; animation: dash 2s linear infinite; }
+  </style>
+  
+  <!-- Background -->
+  <rect width="1000" height="300" fill="url(#bg-grad)"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1A1D23" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1000" height="300" fill="url(#grid)" opacity="0.5"/>
+  
+  <!-- Neural network nodes -->
+  <g class="pulse">
+    <circle cx="100" cy="150" r="4" fill="#E63946"/>
+    <circle cx="200" cy="100" r="3" fill="#4B8EFF"/>
+    <circle cx="200" cy="200" r="3" fill="#4B8EFF"/>
+    <circle cx="300" cy="150" r="4" fill="#E63946"/>
+    <circle cx="400" cy="80" r="3" fill="#4B8EFF"/>
+    <circle cx="400" cy="150" r="3" fill="#4B8EFF"/>
+    <circle cx="400" cy="220" r="3" fill="#4B8EFF"/>
+    <circle cx="500" cy="150" r="4" fill="#E63946"/>
+    <circle cx="600" cy="100" r="3" fill="#4B8EFF"/>
+    <circle cx="600" cy="200" r="3" fill="#4B8EFF"/>
+    <circle cx="700" cy="150" r="4" fill="#E63946"/>
+    <circle cx="800" cy="80" r="3" fill="#4B8EFF"/>
+    <circle cx="800" cy="150" r="3" fill="#4B8EFF"/>
+    <circle cx="800" cy="220" r="3" fill="#4B8EFF"/>
+    <circle cx="900" cy="150" r="4" fill="#E63946"/>
+  </g>
+  
+  <!-- Connection lines -->
+  <g stroke="#1A1D23" stroke-width="1" opacity="0.5">
+    <line x1="100" y1="150" x2="200" y2="100"/>
+    <line x1="100" y1="150" x2="200" y2="200"/>
+    <line x1="200" y1="100" x2="300" y2="150"/>
+    <line x1="200" y1="200" x2="300" y2="150"/>
+    <line x1="300" y1="150" x2="400" y2="80"/>
+    <line x1="300" y1="150" x2="400" y2="150"/>
+    <line x1="300" y1="150" x2="400" y2="220"/>
+    <line x1="400" y1="80" x2="500" y2="150"/>
+    <line x1="400" y1="150" x2="500" y2="150"/>
+    <line x1="400" y1="220" x2="500" y2="150"/>
+    <line x1="500" y1="150" x2="600" y2="100"/>
+    <line x1="500" y1="150" x2="600" y2="200"/>
+    <line x1="600" y1="100" x2="700" y2="150"/>
+    <line x1="600" y1="200" x2="700" y2="150"/>
+    <line x1="700" y1="150" x2="800" y2="80"/>
+    <line x1="700" y1="150" x2="800" y2="150"/>
+    <line x1="700" y1="150" x2="800" y2="220"/>
+    <line x1="800" y1="80" x2="900" y2="150"/>
+    <line x1="800" y1="150" x2="900" y2="150"/>
+    <line x1="800" y1="220" x2="900" y2="150"/>
+  </g>
+  
+  <!-- Glowing scan line -->
+  <rect x="0" y="0" width="200" height="300" fill="url(#glow-red)" class="scan" opacity="0.3"/>
+  
+  <!-- Central AI Core visualization -->
+  <g transform="translate(500, 150)" class="float">
+    <circle r="60" fill="none" stroke="#E63946" stroke-width="2" opacity="0.3"/>
+    <circle r="45" fill="none" stroke="#4B8EFF" stroke-width="2" opacity="0.5" class="rotate"/>
+    <circle r="30" fill="none" stroke="#E63946" stroke-width="2" opacity="0.7" class="rotate" style="animation-direction: reverse;"/>
+    <circle r="15" fill="#E63946" opacity="0.8"/>
+  </g>
+  
+  <!-- Data particles -->
+  <g class="pulse">
+    <circle cx="150" cy="250" r="2" fill="#4B8EFF"/>
+    <circle cx="250" cy="270" r="2" fill="#E63946"/>
+    <circle cx="350" cy="260" r="2" fill="#4B8EFF"/>
+    <circle cx="450" cy="280" r="2" fill="#E63946"/>
+    <circle cx="550" cy="265" r="2" fill="#4B8EFF"/>
+    <circle cx="650" cy="275" r="2" fill="#E63946"/>
+    <circle cx="750" cy="260" r="2" fill="#4B8EFF"/>
+    <circle cx="850" cy="270" r="2" fill="#E63946"/>
+  </g>
+  
+  <!-- Corner accents -->
+  <path d="M 0 0 L 100 0 L 0 100 Z" fill="#E63946" opacity="0.1"/>
+  <path d="M 1000 0 L 900 0 L 1000 100 Z" fill="#4B8EFF" opacity="0.1"/>
+  <path d="M 0 300 L 100 300 L 0 200 Z" fill="#4B8EFF" opacity="0.1"/>
+  <path d="M 1000 300 L 900 300 L 1000 200 Z" fill="#E63946" opacity="0.1"/>
+</svg>

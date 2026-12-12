@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+  <defs>
+    <linearGradient id="chip-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F12"/>
+      <stop offset="100%" style="stop-color:#1A1D23"/>
+    </linearGradient>
+    <filter id="glow-red">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <style>
+    @keyframes data-flow {
+      0% { opacity: 0; transform: translateX(0); }
+      50% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(20px); }
+    }
+    @keyframes rotate-ring {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes pulse-core {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+    .data-flow { animation: data-flow 2s ease-in-out infinite; }
+    .rotate-ring { animation: rotate-ring 10s linear infinite; transform-origin: center; }
+    .pulse-core { animation: pulse-core 3s ease-in-out infinite; }
+  </style>
+  
+  <rect width="900" height="250" fill="#08090D"/>
+  
+  <!-- Central processor chip -->
+  <g transform="translate(450, 125)">
+    <!-- Outer ring -->
+    <circle r="80" fill="none" stroke="#4B8EFF" stroke-width="2" opacity="0.3" class="rotate-ring"/>
+    <circle r="70" fill="none" stroke="#E63946" stroke-width="2" opacity="0.5" class="rotate-ring" style="animation-direction: reverse; animation-duration: 8s;"/>
+    
+    <!-- Chip body -->
+    <rect x="-50" y="-50" width="100" height="100" rx="10" fill="url(#chip-grad)" stroke="#1A1D23" stroke-width="2"/>
+    
+    <!-- Chip pins -->
+    <g stroke="#4B8EFF" stroke-width="2">
+      <!-- Top pins -->
+      <line x1="-40" y1="-50" x2="-40" y2="-60"/>
+      <line x1="-20" y1="-50" x2="-20" y2="-60"/>
+      <line x1="0" y1="-50" x2="0" y2="-60"/>
+      <line x1="20" y1="-50" x2="20" y2="-60"/>
+      <line x1="40" y1="-50" x2="40" y2="-60"/>
+      
+      <!-- Bottom pins -->
+      <line x1="-40" y1="50" x2="-40" y2="60"/>
+      <line x1="-20" y1="50" x2="-20" y2="60"/>
+      <line x1="0" y1="50" x2="0" y2="60"/>
+      <line x1="20" y1="50" x2="20" y2="60"/>
+      <line x1="40" y1="50" x2="40" y2="60"/>
+      
+      <!-- Left pins -->
+      <line x1="-50" y1="-40" x2="-60" y2="-40"/>
+      <line x1="-50" y1="-20" x2="-60" y2="-20"/>
+      <line x1="-50" y1="0" x2="-60" y2="0"/>
+      <line x1="-50" y1="20" x2="-60" y2="20"/>
+      <line x1="-50" y1="40" x2="-60" y2="40"/>
+      
+      <!-- Right pins -->
+      <line x1="50" y1="-40" x2="60" y2="-40"/>
+      <line x1="50" y1="-20" x2="60" y2="-20"/>
+      <line x1="50" y1="0" x2="60" y2="0"/>
+      <line x1="50" y1="20" x2="60" y2="20"/>
+      <line x1="50" y1="40" x2="60" y2="40"/>
+    </g>
+    
+    <!-- Core -->
+    <circle r="25" fill="#E63946" opacity="0.8" class="pulse-core" filter="url(#glow-red)"/>
+    <circle r="15" fill="#08090D"/>
+    <circle r="8" fill="#4B8EFF" class="pulse-core"/>
+  </g>
+  
+  <!-- Data flow particles - left -->
+  <g>
+    <circle cx="250" cy="125" r="4" fill="#4B8EFF" class="data-flow" style="animation-delay: 0s"/>
+    <circle cx="280" cy="115" r="3" fill="#E63946" class="data-flow" style="animation-delay: 0.3s"/>
+    <circle cx="280" cy="135" r="3" fill="#E63946" class="data-flow" style="animation-delay: 0.6s"/>
+    <circle cx="310" cy="125" r="4" fill="#4B8EFF" class="data-flow" style="animation-delay: 0.9s"/>
+  </g>
+  
+  <!-- Data flow particles - right -->
+  <g>
+    <circle cx="650" cy="125" r="4" fill="#4B8EFF" class="data-flow" style="animation-delay: 0.15s"/>
+    <circle cx="620" cy="115" r="3" fill="#E63946" class="data-flow" style="animation-delay: 0.45s"/>
+    <circle cx="620" cy="135" r="3" fill="#E63946" class="data-flow" style="animation-delay: 0.75s"/>
+    <circle cx="590" cy="125" r="4" fill="#4B8EFF" class="data-flow" style="animation-delay: 1.05s"/>
+  </g>
+  
+  <!-- Circuit traces -->
+  <g stroke="#1A1D23" stroke-width="1" opacity="0.5">
+    <path d="M 50 125 L 150 125 L 200 125"/>
+    <path d="M 700 125 L 750 125 L 850 125"/>
+    <path d="M 50 80 L 150 80 L 350 80 L 390 100"/>
+    <path d="M 50 170 L 150 170 L 350 170 L 390 150"/>
+    <path d="M 850 80 L 750 80 L 550 80 L 510 100"/>
+    <path d="M 850 170 L 750 170 L 550 170 L 510 150"/>
+  </g>
+  
+  <!-- Data nodes -->
+  <g fill="#4B8EFF" opacity="0.6">
+    <circle cx="150" cy="125" r="5"/>
+    <circle cx="200" cy="80" r="4"/>
+    <circle cx="200" cy="170" r="4"/>
+    <circle cx="750" cy="125" r="5"/>
+    <circle cx="700" cy="80" r="4"/>
+    <circle cx="700" cy="170" r="4"/>
+  </g>
+  
+  <!-- Labels -->
+  <text x="150" y="145" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">INPUT</text>
+  <text x="750" y="145" text-anchor="middle" font-family="monospace" font-size="10" fill="#8B949E">OUTPUT</text>
+  <text x="450" y="200" text-anchor="middle" font-family="monospace" font-size="10" fill="#E63946">NEUROMORPHIC CORE</text>
+</svg>

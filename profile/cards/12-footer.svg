@@ -10,4 +10,4 @@
 .shine{animation:shine 6s ease-in-out infinite}@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(220%)}}
 .type{animation:type 2s steps(20) infinite}@keyframes type{0%,100%{width:0}50%{width:10px}}
 .slide{animation:slide .8s ease both}@keyframes slide{from{opacity:0;transform:translateX(-20px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="899" height="59" rx="30" fill="#0F1012" stroke="#26292E"/><text x="450" y="36" class="b fade" font-size="13" text-anchor="middle" fill="#A29C94">Thanks for stopping by</text></svg>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="899" height="59" rx="30" fill="#08090D" stroke="#1A1D23"/><text x="450" y="36" class="b fade" font-size="13" text-anchor="middle" fill="#8B949E">Thanks for stopping by</text></svg>
