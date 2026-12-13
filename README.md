@@ -53,8 +53,8 @@ I'm a second-year Computer Science and Engineering student at <b>Maharana Pratap
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavy06/vaibhavy06/output/github-snake-dark.svg">
-    <img width="100%" alt="github snake" src="https://raw.githubusercontent.com/vaibhavy06/vaibhavy06/output/github-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaibhavy06/vaibhavy06/output/github-contribution-grid-snake.svg">
+    <img width="100%" alt="github snake" src="https://raw.githubusercontent.com/vaibhavy06/vaibhavy06/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
