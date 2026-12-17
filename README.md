@@ -81,59 +81,164 @@ I'm a second-year Computer Science and Engineering student at <b>Maharana Pratap
 
 <h3 align="left"><img src="https://api.iconify.design/tabler/code.svg?color=%23E63946" width="30" align="absmiddle"> Programming Languages</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" width="110" alt="Python"> &nbsp;
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" width="90" alt="C++"> &nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" width="120" alt="JavaScript"> &nbsp;
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" width="115" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"> &nbsp;
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"> &nbsp;
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C"> &nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> &nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> &nbsp;
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat" alt="SQL"> &nbsp;
+  <img src="https://img.shields.io/badge/Go%20(Learning)-00ADD8?style=flat&logo=go&logoColor=black" alt="Go">
 </p>
 
-<h3 align="left"><img src="https://api.iconify.design/tabler/layout.svg?color=%23E63946" width="30" align="absmiddle"> Frontend</h3>
+<h3 align="left"><img src="https://api.iconify.design/tabler/layout.svg?color=%23E63946" width="30" align="absmiddle"> Frontend Development</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" width="90" alt="React"> &nbsp;
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" width="95" alt="Next.js"> &nbsp;
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwindcss&logoColor=white" width="100" alt="Tailwind CSS"> &nbsp;
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" width="75" alt="Vite">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React"> &nbsp;
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"> &nbsp;
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"> &nbsp;
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"> &nbsp;
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> &nbsp;
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat" alt="Framer Motion"> &nbsp;
+  <img src="https://img.shields.io/badge/Zustand-433E38?style=flat" alt="Zustand"> &nbsp;
+  <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat" alt="Recharts"> &nbsp;
+  <img src="https://img.shields.io/badge/MapLibre-396CB3?style=flat" alt="MapLibre">
 </p>
 
-<h3 align="left"><img src="https://api.iconify.design/tabler/server.svg?color=%23E63946" width="30" align="absmiddle"> Backend</h3>
+<h3 align="left"><img src="https://api.iconify.design/tabler/server.svg?color=%23E63946" width="30" align="absmiddle"> Backend Development</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" width="100" alt="FastAPI"> &nbsp;
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" width="95" alt="Node.js"> &nbsp;
-  <img src="https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white" width="85" alt="Express"> &nbsp;
-  <img src="https://img.shields.io/badge/REST%20API-000000?style=flat&logo=api&logoColor=white" width="105" alt="REST API">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> &nbsp;
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"> &nbsp;
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white" alt="Express.js"> &nbsp;
+  <img src="https://img.shields.io/badge/REST%20APIs-1F6FEB?style=flat" alt="REST APIs"> &nbsp;
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socketdotio&logoColor=white" alt="Socket.io">
 </p>
 
-<h3 align="left"><img src="https://api.iconify.design/tabler/brain.svg?color=%23E63946" width="30" align="absmiddle"> AI Engineering</h3>
+<h3 align="left"><img src="https://api.iconify.design/tabler/brain.svg?color=%23E63946" width="30" align="absmiddle"> AI & Machine Learning</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/LangChain-3178C6?style=flat&logo=langchain&logoColor=white" width="105" alt="LangChain"> &nbsp;
-  <img src="https://img.shields.io/badge/LangGraph-FF6B6B?style=flat&logo=langgraph&logoColor=white" width="100" alt="LangGraph"> &nbsp;
-  <img src="https://img.shields.io/badge/CrewAI-A371F7?style=flat&logo=crewai&logoColor=white" width="95" alt="CrewAI"> &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" width="90" alt="NumPy"> &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" width="85" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"> &nbsp;
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"> &nbsp;
+  <img src="https://img.shields.io/badge/Scikit%20learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="Scikit-learn"> &nbsp;
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"> &nbsp;
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"> &nbsp;
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-A371F7?style=flat" alt="Sentence Transformers"> &nbsp;
+  <img src="https://img.shields.io/badge/NLP-3FB950?style=flat" alt="NLP"> &nbsp;
+  <img src="https://img.shields.io/badge/Embeddings-8250DF?style=flat" alt="Embeddings"> &nbsp;
+  <img src="https://img.shields.io/badge/Semantic%20Search-38BDF8?style=flat" alt="Semantic Search"> &nbsp;
+  <img src="https://img.shields.io/badge/Model%20Evaluation-D29922?style=flat" alt="Model Evaluation">
 </p>
 
-<h3 align="left"><img src="https://api.iconify.design/tabler/database.svg?color=%23E63946" width="30" align="absmiddle"> Databases</h3>
+<h3 align="left"><img src="https://api.iconify.design/tabler/sparkles.svg?color=%23E63946" width="30" align="absmiddle"> LLM Engineering & Generative AI</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" width="115" alt="PostgreSQL"> &nbsp;
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" width="85" alt="Redis"> &nbsp;
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" width="85" alt="SQLite">
+  <b>Agentic Systems & Frameworks:</b><br>
+  <img src="https://img.shields.io/badge/Agentic%20AI-FF8C42?style=flat" alt="Agentic AI"> &nbsp;
+  <img src="https://img.shields.io/badge/Multi%20Agent%20Systems-A371F7?style=flat" alt="Multi-Agent Systems"> &nbsp;
+  <img src="https://img.shields.io/badge/LangChain-3178C6?style=flat&logo=langchain&logoColor=white" alt="LangChain"> &nbsp;
+  <img src="https://img.shields.io/badge/LangGraph-FF6B6B?style=flat&logo=langgraph&logoColor=white" alt="LangGraph"> &nbsp;
+  <img src="https://img.shields.io/badge/CrewAI-A371F7?style=flat&logo=crewai&logoColor=white" alt="CrewAI"> &nbsp;
+  <img src="https://img.shields.io/badge/LangSmith-412991?style=flat" alt="LangSmith">
+</p>
+<p align="left">
+  <b>Core LLM Concepts:</b><br>
+  <img src="https://img.shields.io/badge/Transformer%20Architecture-1F6FEB?style=flat" alt="Transformer Architecture"> &nbsp;
+  <img src="https://img.shields.io/badge/Self%20Attention-8250DF?style=flat" alt="Self-Attention"> &nbsp;
+  <img src="https://img.shields.io/badge/Tokenization%20%26%20Embeddings-3FB950?style=flat" alt="Tokenization & Embeddings"> &nbsp;
+  <img src="https://img.shields.io/badge/RAG-E63946?style=flat" alt="RAG"> &nbsp;
+  <img src="https://img.shields.io/badge/LLM%20Fine%20Tuning-2DD4BF?style=flat" alt="LLM Fine-Tuning"> &nbsp;
+  <img src="https://img.shields.io/badge/LoRA%20%26%20QLoRA-8B949E?style=flat" alt="LoRA & QLoRA"> &nbsp;
+  <img src="https://img.shields.io/badge/Quantization-6E7681?style=flat" alt="Quantization"> &nbsp;
+  <img src="https://img.shields.io/badge/Guardrails%20%26%20Evaluation-3FB950?style=flat" alt="Guardrails & Evaluation"> &nbsp;
+  <img src="https://img.shields.io/badge/Hallucination%20Reduction-D29922?style=flat" alt="Hallucination Reduction"> &nbsp;
+  <img src="https://img.shields.io/badge/Prompt%20Injection%20Prevention-E63946?style=flat" alt="Prompt Injection Prevention">
 </p>
 
-<h3 align="left"><img src="https://api.iconify.design/tabler/cloud.svg?color=%23E63946" width="30" align="absmiddle"> Infrastructure</h3>
+<h3 align="left"><img src="https://api.iconify.design/tabler/bolt.svg?color=%23FFD43B" width="30" align="absmiddle"> LLM Inference & Systems Engineering</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" width="90" alt="Docker"> &nbsp;
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" width="125" alt="Kubernetes"> &nbsp;
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" width="70" alt="Git"> &nbsp;
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" width="90" alt="GitHub">
+  <b>Serving Frameworks:</b><br>
+  <img src="https://img.shields.io/badge/vLLM-E63946?style=flat" alt="vLLM"> &nbsp;
+  <img src="https://img.shields.io/badge/SGLang-3FB950?style=flat" alt="SGLang"> &nbsp;
+  <img src="https://img.shields.io/badge/llama.cpp-A371F7?style=flat" alt="llama.cpp">
+</p>
+<p align="left">
+  <b>Optimization Techniques:</b><br>
+  <img src="https://img.shields.io/badge/KV%20Cache%20Optimization-D29922?style=flat" alt="KV Cache Optimization"> &nbsp;
+  <img src="https://img.shields.io/badge/Continuous%20Batching-1F6FEB?style=flat" alt="Continuous Batching"> &nbsp;
+  <img src="https://img.shields.io/badge/PagedAttention-8250DF?style=flat" alt="PagedAttention"> &nbsp;
+  <img src="https://img.shields.io/badge/FlashAttention-FF6B6B?style=flat" alt="FlashAttention"> &nbsp;
+  <img src="https://img.shields.io/badge/Dynamic%20Batching-38BDF8?style=flat" alt="Dynamic Batching"> &nbsp;
+  <img src="https://img.shields.io/badge/Speculative%20Decoding-3FB950?style=flat" alt="Speculative Decoding"> &nbsp;
+  <img src="https://img.shields.io/badge/Tensor%20Parallelism-A371F7?style=flat" alt="Tensor Parallelism"> &nbsp;
+  <img src="https://img.shields.io/badge/Pipeline%20Parallelism-6366F1?style=flat" alt="Pipeline Parallelism"> &nbsp;
+  <img src="https://img.shields.io/badge/GPU%20Memory%20Optimization-76B900?style=flat" alt="GPU Memory Optimization"> &nbsp;
+  <img src="https://img.shields.io/badge/Inference%20Throughput%20Optimization-14B8A6?style=flat" alt="Inference Throughput Optimization"> &nbsp;
+  <img src="https://img.shields.io/badge/Latency%20Optimization-D29922?style=flat" alt="Latency Optimization">
+</p>
+<p align="left">
+  <i>Serving frameworks are hands-on. Optimization techniques reflect strong conceptual grounding with active implementation underway.</i>
+</p>
+
+<h3 align="left"><img src="https://api.iconify.design/tabler/database.svg?color=%23E63946" width="30" align="absmiddle"> Databases & Vector Stores</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite"> &nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"> &nbsp;
+  <img src="https://img.shields.io/badge/FAISS-1877F2?style=flat" alt="FAISS"> &nbsp;
+  <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=flat" alt="ChromaDB">
+</p>
+
+<h3 align="left"><img src="https://api.iconify.design/tabler/cloud.svg?color=%23E63946" width="30" align="absmiddle"> DevOps & Cloud</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"> &nbsp;
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"> &nbsp;
+  <img src="https://img.shields.io/badge/GitHub-30363D?style=flat&logo=github&logoColor=white" alt="GitHub"> &nbsp;
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"> &nbsp;
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel"> &nbsp;
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" alt="Render"> &nbsp;
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"> &nbsp;
+  <img src="https://img.shields.io/badge/CI%2FCD-8B949E?style=flat" alt="CI/CD">
+</p>
+
+<h3 align="left"><img src="https://api.iconify.design/tabler/shield.svg?color=%23E63946" width="30" align="absmiddle"> Cybersecurity</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/TryHackMe-E63946?style=flat&logo=tryhackme&logoColor=white" alt="TryHackMe"> &nbsp;
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-00E5FF?style=flat&logo=hackthebox&logoColor=black" alt="Hack The Box"> &nbsp;
+  <img src="https://img.shields.io/badge/PortSwigger-58A6FF?style=flat&logo=portswigger&logoColor=white" alt="PortSwigger"> &nbsp;
+  <img src="https://img.shields.io/badge/OWASP-5C2D91?style=flat&logo=owasp&logoColor=white" alt="OWASP"> &nbsp;
+  <img src="https://img.shields.io/badge/Web%20Application%20Security-3FB950?style=flat" alt="Web Application Security"> &nbsp;
+  <img src="https://img.shields.io/badge/Penetration%20Testing-D29922?style=flat" alt="Penetration Testing">
+</p>
+
+<h3 align="left"><img src="https://api.iconify.design/tabler/robot.svg?color=%23E63946" width="30" align="absmiddle"> Robotics & Autonomous Systems</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/ROS-22314E?style=flat" alt="ROS"> &nbsp;
+  <img src="https://img.shields.io/badge/Gazebo-66CCFF?style=flat" alt="Gazebo"> &nbsp;
+  <img src="https://img.shields.io/badge/TurtleBot3-00B4D8?style=flat" alt="TurtleBot3"> &nbsp;
+  <img src="https://img.shields.io/badge/SLAM-3FB950?style=flat" alt="SLAM"> &nbsp;
+  <img src="https://img.shields.io/badge/Computer%20Vision-8250DF?style=flat" alt="Computer Vision"> &nbsp;
+  <img src="https://img.shields.io/badge/Autonomous%20Navigation-D29922?style=flat" alt="Autonomous Navigation"> &nbsp;
+  <img src="https://img.shields.io/badge/VLA%20Models-A371F7?style=flat" alt="Vision-Language-Action Models"> &nbsp;
+  <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat&logo=nvidia&logoColor=white" alt="NVIDIA Jetson"> &nbsp;
+  <img src="https://img.shields.io/badge/Isaac%20Sim-3FB950?style=flat" alt="Isaac Sim"> &nbsp;
+  <img src="https://img.shields.io/badge/MuJoCo-00A86B?style=flat" alt="MuJoCo">
+</p>
+
+<h3 align="left"><img src="https://api.iconify.design/tabler/microscope.svg?color=%234B8EFF" width="30" align="absmiddle"> Research Interests</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/Neuromorphic%20Computing-E63946?style=flat" alt="Neuromorphic Computing"> &nbsp;
+  <img src="https://img.shields.io/badge/Brain%20Inspired%20Computing-A371F7?style=flat" alt="Brain-Inspired Computing"> &nbsp;
+  <img src="https://img.shields.io/badge/AI%20on%20Chip-3FB950?style=flat" alt="AI-on-Chip"> &nbsp;
+  <img src="https://img.shields.io/badge/Nanowire%20Synapses-58A6FF?style=flat" alt="Nanowire Synapses"> &nbsp;
+  <img src="https://img.shields.io/badge/Edge%20AI-D29922?style=flat" alt="Edge AI"> &nbsp;
+  <img src="https://img.shields.io/badge/Efficient%20LLM%20Inference-1F6FEB?style=flat" alt="Efficient LLM Inference"> &nbsp;
+  <img src="https://img.shields.io/badge/Agentic%20RAG-FF8C42?style=flat" alt="Agentic RAG"> &nbsp;
+  <img src="https://img.shields.io/badge/Multi%20Agent%20Systems-8250DF?style=flat" alt="Multi-Agent Systems"> &nbsp;
+  <img src="https://img.shields.io/badge/Autonomous%20Robotics-00A86B?style=flat" alt="Autonomous Robotics">
 </p>
 
 <h3 align="left"><img src="https://api.iconify.design/tabler/compass.svg?color=%234B8EFF" width="30" align="absmiddle"> Currently Exploring</h3>
 <p align="left">
-  <img src="https://img.shields.io/badge/MCP-4B8EFF?style=flat&logo=modelcontextprotocol&logoColor=white" width="70" alt="MCP"> &nbsp;
-  <img src="https://img.shields.io/badge/RAG-E63946?style=flat&logo=retrieval&logoColor=white" width="65" alt="RAG"> &nbsp;
-  <img src="https://img.shields.io/badge/LLM%20Evals-A371F7?style=flat&logo=evaluation&logoColor=white" width="100" alt="LLM Evals"> &nbsp;
-  <img src="https://img.shields.io/badge/AI%20Guardrails-3FB950?style=flat&logo=security&logoColor=white" width="115" alt="AI Guardrails"> &nbsp;
-  <img src="https://img.shields.io/badge/MLOps-D29922?style=flat&logo=mlops&logoColor=white" width="85" alt="MLOps">
+  <img src="https://img.shields.io/badge/LLM%20Inference%20Optimization-4B8EFF?style=flat" alt="LLM Inference Optimization"> &nbsp;
+  <img src="https://img.shields.io/badge/KV%20Cache%20%26%20Memory%20Efficient%20Attention-4B8EFF?style=flat" alt="KV Cache & Memory-Efficient Attention"> &nbsp;
+  <img src="https://img.shields.io/badge/Neuromorphic%20Computing-A371F7?style=flat" alt="Neuromorphic Computing"> &nbsp;
+  <img src="https://img.shields.io/badge/Agentic%20AI%20Architectures-D29922?style=flat" alt="Agentic AI Architectures"> &nbsp;
+  <img src="https://img.shields.io/badge/Autonomous%20Robotics-3FB950?style=flat" alt="Autonomous Robotics">
 </p>
 
 ---
