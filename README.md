@@ -63,9 +63,7 @@ I'm a second-year Computer Science and Engineering student at <b>Maharana Pratap
 </div>
 <br>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=vaibhavy06&show_icons=true&hide_border=false&count_private=true&card_width=600&title_color=E63946&icon_color=E63946&text_color=FFFFFF&bg_color=08090D&border_color=1A1D23" alt="GitHub Stats" />
-</div>
+
 
 <div align="center">
   <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhavy06&theme=dark&hide_border=true&background=08090D&stroke=1A1D23&ring=E63946&fire=FF6B6B&currStreakLabel=FFFFFF&sideLabels=8B949E&dates=4B8EFF" alt="Contribution Streak" />
