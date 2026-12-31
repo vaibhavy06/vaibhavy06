@@ -59,7 +59,7 @@ I'm a second-year Computer Science and Engineering student at <b>Maharana Pratap
 </p>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavy06&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact&card_width=600&title_color=E63946&icon_color=E63946&text_color=FFFFFF&bg_color=08090D&border_color=1A1D23" alt="Top Languages" />
+  <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vaibhavy06&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact&card_width=600&title_color=E63946&icon_color=E63946&text_color=FFFFFF&bg_color=08090D&border_color=1A1D23" alt="Top Languages" />
 </div>
 <br>
 
